@@ -8,21 +8,40 @@
 		<link rel="icon" type="image/x-icon" href="/images/favicon.ico">
 		<noscript><link rel="stylesheet" href="assets/css/noscript.css" /></noscript>
 		<style>
-			figure {
-				width: 190px !important;
-			}
-			span {
-				text-transform: none !important;
-				font-size: 17px;
-				font-family: "Roboto", sans-serif;
-				font-weight: 300;
-				display: block;
+			.about {
+				display: flex;
+				gap: 3rem;
+				align-items: flex-start;
 				text-align: left;
-				line-height: 30px;
+				margin-bottom: 2.5rem;
 			}
-			p {
-				font-size: 25px !important;
-				font-style: normal !important;
+			.about .bio { flex: 1; }
+			.about .bio h2 { margin-bottom: 1rem; }
+			.about .bio p {
+				font-size: 0.95rem;
+				line-height: 1.75;
+				margin-bottom: 1.25rem;
+			}
+			.about figure {
+				width: 220px;
+				flex-shrink: 0;
+				margin: 0;
+				text-align: center;
+			}
+			.about figure img {
+				width: 100%;
+				border-radius: 12px;
+				display: block;
+				margin-bottom: 0.75rem;
+			}
+			.about figcaption {
+				font-size: 0.8rem;
+				line-height: 1.5;
+				color: #6b7480;
+			}
+			.about figcaption strong { color: #212931; display: block; }
+			@media screen and (max-width: 736px) {
+				.about { flex-direction: column-reverse; align-items: center; gap: 1.5rem; }
 			}
 		</style>
 	</head>
@@ -41,7 +60,7 @@
 					</div>
 
 					<header id="header">
-						<p class="logo">Yoga Sathyanarayanan</h5>
+						<a href="/" class="logo">Yoga Sathyanarayanan</a>
 					</header>
 
 				<!-- Nav -->
@@ -50,7 +69,7 @@
 							<li class="active"><a href="/">About</a></li>
 							<li><a href="education/">Education</a></li>
 							<li><a href="experience/">Experience</a></li>
-							<li><a href="projects/1/">Projects</a></li>
+							<li><a href="projects/">Projects</a></li>
 							<!-- <li><a href="skills/">Skill Set</a></li> -->
 							<li><a href="blogs/courses/">Blogs</a></li>
 							<li><a href="art/">Art</a></li>
@@ -66,26 +85,24 @@
 
 						<!-- Featured Post -->
 							<article class="post featured" style="padding-top: 3rem;">
-								<header class="major">
-									<figure class="image right">
-										<img src="images/photo.jpg" alt="" /><br/>
-										<figcaption><h6 style="text-transform: none;">Yogarajalakshmi (Yoga) Sathyanarayanan<br/>Software Developer</h6></figcaption>
+								<div class="about">
+									<div class="bio">
+										<h2>Hi, I'm Yoga!</h2>
+										<p>I'm a passionate software engineer and creative thinker, currently pursuing my Master's
+										in Computer Science at NYU. With hands-on experience in full-stack development, big data, machine learning,
+										distributed systems, and cloud technologies plus an immense love for finding bugs and problem-solving,
+										I love building impactful digital solutions.</p>
+										<p>My interests beyond coding: writing blogs, sketching, playing the keyboard, and reading books (especially sci-fi!).
+										I'm always eager to learn, create, and collaborate on projects that make a difference!</p>
+										<p><b>Contact:</b>&nbsp; <a href="mailto:ys6678@nyu.edu">ys6678@nyu.edu</a> &middot; <a href="https://www.linkedin.com/in/yoga-sathyanarayanan/" target="_blank">LinkedIn</a> &middot; <a href="https://github.com/yogarajalakshmi-s" target="_blank">GitHub</a></p>
+									</div>
+									<figure>
+										<img src="images/photo.jpg" alt="Yoga Sathyanarayanan" />
+										<figcaption><strong>Yogarajalakshmi (Yoga) Sathyanarayanan</strong>Software Developer</figcaption>
 									</figure>
-									<span>
-										<p><b>Bio</b></p>
-										<b>Hi, I'm Yoga!</b><br><br>
-										I'm a passionate software engineer and creative thinker, currently pursuing my Master's 
-										in Computer Science at NYU. With hands-on experience in full-stack development, big data, machine learning, 
-										distributed systems, and cloud technologies plus an immense love for finding bugs and problem-solving, 
-										I love building impactful digital solutions. My interests beyond coding: Writing blogs, sketching, 
-										playing the keyboard, and reading books (especially sci-fi!). I'm always eager to learn, create, and collaborate 
-										on projects that make a difference!
-										<br><br>
-										<b>Contact:</b>&nbsp; ys6678@nyu.edu | <a href="https://www.linkedin.com/in/yoga-sathyanarayanan/" target="_blank">Linkedin</a>
-									</span>
-								</header>
+								</div>
 								<ul class="actions special">
-									<li><a href="projects/1/" class="button large">Projects</a></li>
+									<li><a href="projects/" class="button large">Projects</a></li>
 									<li><a href="education/" class="button large">Education</a></li>
 									<li><a href="experience/" class="button large">Experience</a></li>
 									<li><a href="blogs/courses/" class="button large">Blogs</a></li>
