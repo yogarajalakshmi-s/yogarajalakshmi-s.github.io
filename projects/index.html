@@ -1,617 +1,551 @@
-<!DOCTYPE html>
-<html lang="en">
+<!DOCTYPE HTML>
+<html>
 	<head>
+		<title>Projects | Yoga Sathyanarayanan</title>
 		<meta charset="utf-8" />
-		<meta name="viewport" content="width=device-width, initial-scale=1" />
-		<title>Projects · Yoga Sathyanarayanan</title>
-		<meta name="description" content="Yoga Sathyanarayanan: software engineer, NYU CS, and occasional illustrator." />
-		<link rel="icon" type="image/x-icon" href="../images/favicon.ico" />
-		<link rel="stylesheet" href="../assets/css/fontawesome-all.min.css" />
-		<link rel="stylesheet" href="../assets/css/site.css" />
+		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+		<link rel="stylesheet" href="../assets/css/main.css" />
+		<link rel="stylesheet" href="../assets/css/portfolio.css" />
+		<link rel="icon" type="image/x-icon" href="../images/favicon.ico">
+		<noscript><link rel="stylesheet" href="../assets/css/noscript.css" /></noscript>
 	</head>
-	<body>
-		<header class="topbar">
-			<div class="wrap">
-				<a href="../" class="brand">Yoga<span>.</span></a>
-				<nav class="nav" aria-label="Main">
-				<a href="../">About</a>
-				<a href="../experience/">Experience</a>
-				<a href="../education/">Education</a>
-				<a href="../projects/" class="active" aria-current="page">Projects</a>
-				<a href="../blogs/courses/">Blog</a>
-				<a href="../art/">Art</a>
-				</nav>
-				<div class="social">
-					<a href="https://github.com/yogarajalakshmi-s" target="_blank" rel="noopener" aria-label="GitHub"><i class="fab fa-github"></i></a>
-					<a href="https://www.linkedin.com/in/yoga-sathyanarayanan/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
-					<a href="mailto:ys6678@nyu.edu" aria-label="Email"><i class="fas fa-envelope"></i></a>
-				</div>
-			</div>
-		</header>
+	<body class="is-preload">
 
-		<main>
-			<div class="wrap">
-				<header class="page-head">
-					<span class="eyebrow">Projects</span>
-					<h1>Things I've <em class="serif">built</em></h1>
-					<p class="lede">AI infrastructure, distributed systems, ML research, full-stack apps and a few games. Every card links to its code; some also have a live demo.</p>
+		<!-- Wrapper -->
+			<div id="wrapper">
+
+				<!-- Header -->
+				<header id="header">
+					<h2>Yoga Sathyanarayanan</h2>
+					<p>Projects</p>
 				</header>
 
-				<div class="pills" role="toolbar" aria-label="Filter projects">
-					<button class="active" data-filter="all">All</button>
-					<button data-filter="recent">Recent</button>
-					<button data-filter="ai">AI / ML</button>
-					<button data-filter="systems">Systems</button>
-					<button data-filter="web">Web apps</button>
-					<button data-filter="data">Data</button>
-					<button data-filter="oss">Open source</button>
-					<button data-filter="games">Games</button>
-				</div>
+				<!-- Nav -->
+					<nav id="nav">
+						<ul class="links">
+							<li><a href="../">About</a></li>
+							<li><a href="../education/">Education</a></li>
+							<li><a href="../experience/">Experience</a></li>
+							<li class="active"><a href="../projects/">Projects</a></li>
+							<li><a href="../blogs/courses/">Blogs</a></li>
+							<li><a href="../art/">Art</a></li>
+						</ul>
+						<ul class="icons">
+							<li><a href="https://www.linkedin.com/in/yoga-sathyanarayanan/" class="icon brands fa-linkedin" target="_blank"><span class="label">LinkedIn</span></a></li>
+							<li><a href="https://github.com/yogarajalakshmi-s" class="icon brands fa-github" target="_blank"><span class="label">GitHub</span></a></li>
+						</ul>
+					</nav>
 
-				<section class="project-section" id="recent">
-					<h2 class="section-title">Recent work · 2025–2026</h2>
-					<div class="project-grid">
-						<article class="card project" data-filter="ai systems recent">
-							<div class="media g-2" aria-hidden="true"><i class="fas fa-notes-medical"></i></div>
-							<div class="body">
-								<h3>Orderly <span class="badge">New</span></h3>
-								<p class="meta">Dec 2026 · Python</p>
-								<p class="desc">Reliable execution and reconciliation for AI agents that write orders into EMRs. When an order request times out, Orderly works out whether it landed, so a patient never gets a duplicate or a missing order.</p>
-								<ul class="chips"><li>Python</li><li>AI agents</li><li>Healthcare</li><li>Idempotency</li></ul>
-								<div class="links">
-								<a href="https://github.com/yogarajalakshmi-s/orderly" target="_blank" rel="noopener"><i class="fab fa-github"></i> GitHub</a>
-								<a href="https://34-73-41-248.sslip.io" target="_blank" rel="noopener"><i class="fas fa-external-link-alt"></i> Live demo</a>
-								</div>
-							</div>
-						</article>
-						<article class="card project" data-filter="data recent">
-							<div class="media g-4" aria-hidden="true"><i class="fas fa-bolt"></i></div>
-							<div class="body">
-								<h3>IEX Energy Data Lake <span class="badge">New</span></h3>
-								<p class="meta">Nov 2026 · Python</p>
-								<p class="desc">A point-in-time-aware Bronze/Silver/Gold data lake for forecasting the Indian Energy Exchange day-ahead clearing price, joining 15-minute market data with GFS forecasts and ERA5 weather.</p>
-								<ul class="chips"><li>Python</li><li>Data engineering</li><li>Medallion architecture</li><li>Weather data</li></ul>
-								<div class="links">
-								<a href="https://github.com/yogarajalakshmi-s/iex-energy-data-lake" target="_blank" rel="noopener"><i class="fab fa-github"></i> GitHub</a>
-								</div>
-							</div>
-						</article>
-						<article class="card project" data-filter="ai systems recent">
-							<div class="media g-1" aria-hidden="true"><i class="fas fa-network-wired"></i></div>
-							<div class="body">
-								<h3>InferMesh <span class="badge">New</span></h3>
-								<p class="meta">Oct 2026 · Python</p>
-								<p class="desc">A distributed AI inference control plane: resource-aware routing, scheduling, admission control and fault tolerance across heterogeneous model-serving backends.</p>
-								<ul class="chips"><li>Python</li><li>FastAPI</li><li>asyncio</li><li>Docker</li><li>Distributed systems</li></ul>
-								<div class="links">
-								<a href="https://github.com/yogarajalakshmi-s/infermesh" target="_blank" rel="noopener"><i class="fab fa-github"></i> GitHub</a>
-								</div>
-							</div>
-						</article>
-						<article class="card project" data-filter="ai web recent">
-							<div class="media g-3" aria-hidden="true"><i class="fas fa-microphone-alt"></i></div>
-							<div class="body">
-								<h3>TwinMind Live Suggestions <span class="badge">New</span></h3>
-								<p class="meta">Apr 2026 · TypeScript</p>
-								<p class="desc">A live meeting copilot that transcribes your mic in real time and surfaces three useful suggestions every 30 seconds: questions to ask, talking points and fact-checks.</p>
-								<ul class="chips"><li>React</li><li>TypeScript</li><li>Express</li><li>Whisper</li><li>LLMs</li></ul>
-								<div class="links">
-								<a href="https://github.com/yogarajalakshmi-s/twinmind-web-app" target="_blank" rel="noopener"><i class="fab fa-github"></i> GitHub</a>
-								<a href="https://twinmind-web-app.vercel.app" target="_blank" rel="noopener"><i class="fas fa-external-link-alt"></i> Live demo</a>
-								</div>
-							</div>
-						</article>
-						<article class="card project" data-filter="ai recent">
-							<div class="media g-6" aria-hidden="true"><i class="fas fa-brain"></i></div>
-							<div class="body">
-								<h3>RLHF Mini Pipeline</h3>
-								<p class="meta">Dec 2025 · Python</p>
-								<p class="desc">An end-to-end preference-learning pipeline on small open-source LMs (reward model, PPO and DPO) built to study reward hacking and over-optimisation.</p>
-								<ul class="chips"><li>PyTorch</li><li>Transformers</li><li>TRL</li><li>PPO / DPO</li></ul>
-								<div class="links">
-								<a href="https://github.com/yogarajalakshmi-s/rlhf-mini-pipeline" target="_blank" rel="noopener"><i class="fab fa-github"></i> GitHub</a>
-								</div>
-							</div>
-						</article>
-						<article class="card project" data-filter="ai recent">
-							<div class="media g-5" aria-hidden="true"><i class="fas fa-flask"></i></div>
-							<div class="body">
-								<h3>LLM Failure Modes</h3>
-								<p class="meta">Dec 2025 · Research</p>
-								<p class="desc">Controlled experiments on how open-source LLMs break under prompt rephrasing, distribution shift and decoding changes, across LLaMA and Mistral model families.</p>
-								<ul class="chips"><li>LLMs</li><li>Evaluation</li><li>LLaMA</li><li>Mistral</li></ul>
-								<div class="links">
-								<a href="https://github.com/yogarajalakshmi-s/llm-failure-modes" target="_blank" rel="noopener"><i class="fab fa-github"></i> GitHub</a>
-								</div>
-							</div>
-						</article>
-						<article class="card project" data-filter="systems recent">
-							<div class="media g-8" aria-hidden="true"><i class="fas fa-signature"></i></div>
-							<div class="body">
-								<h3>Signature Scheme Decision Tree</h3>
-								<p class="meta">Dec 2025 · Python</p>
-								<p class="desc">An interactive CLI that helps non-experts pick a digital signature scheme by asking a few adaptive questions about size, speed and security trade-offs.</p>
-								<ul class="chips"><li>Python</li><li>Cryptography</li><li>CLI</li></ul>
-								<div class="links">
-								<a href="https://github.com/yogarajalakshmi-s/decision-tree-assistant" target="_blank" rel="noopener"><i class="fab fa-github"></i> GitHub</a>
-								</div>
-							</div>
-						</article>
-						<article class="card project" data-filter="systems recent">
-							<div class="media g-5" aria-hidden="true"><i class="fas fa-terminal"></i></div>
-							<div class="body">
-								<h3>mysh: Custom Linux Shell</h3>
-								<p class="meta">May 2025 · C</p>
-								<p class="desc">A Unix shell written in C with built-ins, piping, I/O redirection, background jobs and signal handling.</p>
-								<ul class="chips"><li>C</li><li>Linux</li><li>Processes</li><li>Systems programming</li></ul>
-								<div class="links">
-								<a href="https://github.com/yogarajalakshmi-s/custom-linux-shell" target="_blank" rel="noopener"><i class="fab fa-github"></i> GitHub</a>
-								</div>
-							</div>
-						</article>
-						<article class="card project" data-filter="data systems recent">
-							<div class="media g-7" aria-hidden="true"><i class="fas fa-spider"></i></div>
-							<div class="body">
-								<h3>Scrapy Job Ingestion Pipeline</h3>
-								<p class="meta">Apr 2025 · Python</p>
-								<p class="desc">A containerised ingestion pipeline that scrapes job data with Scrapy, stores it in MongoDB and deduplicates with Redis.</p>
-								<ul class="chips"><li>Scrapy</li><li>MongoDB</li><li>Redis</li><li>Docker Compose</li></ul>
-								<div class="links">
-								<a href="https://github.com/yogarajalakshmi-s/canaria-project" target="_blank" rel="noopener"><i class="fab fa-github"></i> GitHub</a>
-								</div>
-							</div>
-						</article>
-						<article class="card project" data-filter="ai recent">
-							<div class="media g-1" aria-hidden="true"><i class="fas fa-layer-group"></i></div>
-							<div class="body">
-								<h3>ResNet on CIFAR-10</h3>
-								<p class="meta">Mar 2025 · PyTorch</p>
-								<p class="desc">A modified ResNet designed and trained from scratch under a 5M-parameter budget, using augmentation, dropout and learning-rate scheduling.</p>
-								<ul class="chips"><li>PyTorch</li><li>Deep learning</li><li>CNNs</li></ul>
-								<div class="links">
-								<a href="https://github.com/yogarajalakshmi-s/dl-project-1-resnet-model" target="_blank" rel="noopener"><i class="fab fa-github"></i> GitHub</a>
-								</div>
-							</div>
-						</article>
-						<article class="card project" data-filter="ai data recent">
-							<div class="media g-2" aria-hidden="true"><i class="fas fa-microscope"></i></div>
-							<div class="body">
-								<h3>Lung Cancer Tissue Classification</h3>
-								<p class="meta">Jan 2025 · Python</p>
-								<p class="desc">An ensemble of SVM, XGBoost and Random Forest that classifies 15,000 histopathology images into three tissue types; XGBoost reached 99.3% accuracy.</p>
-								<ul class="chips"><li>scikit-learn</li><li>XGBoost</li><li>Computer vision</li></ul>
-								<div class="links">
-								<a href="https://github.com/yogarajalakshmi-s/lung-cancer-images-detection" target="_blank" rel="noopener"><i class="fab fa-github"></i> GitHub</a>
-								</div>
-							</div>
-						</article>
-						<article class="card project" data-filter="web recent">
-							<div class="media g-8" aria-hidden="true"><i class="fas fa-chart-line"></i></div>
-							<div class="body">
-								<h3>Value Glance</h3>
-								<p class="meta">Jan 2025 · React + Flask</p>
-								<p class="desc">A financial data app for filtering and sorting Apple&#x27;s annual income-statement metrics, built on the Financial Modeling Prep API.</p>
-								<ul class="chips"><li>React</li><li>Tailwind CSS</li><li>Flask</li><li>REST API</li></ul>
-								<div class="links">
-								<a href="https://github.com/yogarajalakshmi-s/value-glance-app" target="_blank" rel="noopener"><i class="fab fa-github"></i> GitHub</a>
-								<a href="https://value-glance-mkvks3rg9-yoga-sathyanarayanans-projects.vercel.app/" target="_blank" rel="noopener"><i class="fas fa-external-link-alt"></i> Live demo</a>
-								</div>
-							</div>
-						</article>
-					</div>
-				</section>
-				<section class="project-section" id="open-source">
-					<h2 class="section-title">Open-source contributions</h2>
-					<div class="project-grid">
-						<article class="card project" data-filter="oss systems recent">
-							<div class="media g-2" aria-hidden="true"><i class="fas fa-server"></i></div>
-							<div class="body">
-								<h3>nginx / nginx-gateway-fabric</h3>
-								<p class="meta">Merged Jun 2026 · Go</p>
-								<p class="desc">Made the least_time load-balancing method available in the open-source build and updated the default load-balancing methods.</p>
-								<ul class="chips"><li>Go</li><li>Kubernetes</li><li>Gateway API</li></ul>
-								<div class="links">
-								<a href="https://github.com/nginx/nginx-gateway-fabric/pull/5381" target="_blank" rel="noopener"><i class="fas fa-code-branch"></i> Pull request</a>
-								</div>
-							</div>
-						</article>
-						<article class="card project" data-filter="oss recent">
-							<div class="media g-1" aria-hidden="true"><i class="fas fa-cubes"></i></div>
-							<div class="body">
-								<h3>kubeflow / sdk</h3>
-								<p class="meta">Merged Jun 2026 · Python</p>
-								<p class="desc">Fixed CI tooling that dropped header comments when update_overrides ran more than once.</p>
-								<ul class="chips"><li>Python</li><li>CI</li><li>Kubeflow</li></ul>
-								<div class="links">
-								<a href="https://github.com/kubeflow/sdk/pull/503" target="_blank" rel="noopener"><i class="fas fa-code-branch"></i> Pull request</a>
-								</div>
-							</div>
-						</article>
-						<article class="card project" data-filter="oss systems recent">
-							<div class="media g-6" aria-hidden="true"><i class="fas fa-box"></i></div>
-							<div class="body">
-								<h3>canonical / lxd</h3>
-								<p class="meta">Merged May 2026 · Go</p>
-								<p class="desc">Fixed the lxc image list architecture filter so it matches the values the CLI displays.</p>
-								<ul class="chips"><li>Go</li><li>CLI</li><li>Containers</li></ul>
-								<div class="links">
-								<a href="https://github.com/canonical/lxd/pull/18292" target="_blank" rel="noopener"><i class="fas fa-code-branch"></i> Pull request</a>
-								</div>
-							</div>
-						</article>
-					</div>
-				</section>
-				<section class="project-section" id="web-apps">
-					<h2 class="section-title">Web &amp; desktop apps</h2>
-					<div class="project-grid">
-						<article class="card project" data-filter="web">
-							<div class="media"><img src="../images/restaurant.jpg" alt="" loading="lazy" /></div>
-							<div class="body">
-								<h3>CERN | Restaurant App</h3>
-								<p class="meta">2023 · Vue</p>
-								<p class="desc">Full-stack restaurant ordering app built for the Origin full-stack challenge.</p>
-								<ul class="chips"><li>Vue</li><li>Full stack</li></ul>
-								<div class="links">
-								<a href="https://github.com/yogarajalakshmi-s/origin-full-stack-restaurant-challenge" target="_blank" rel="noopener"><i class="fab fa-github"></i> GitHub</a>
-								</div>
-							</div>
-						</article>
-						<article class="card project" data-filter="web">
-							<div class="media"><img src="../images/blog.jpg" alt="" loading="lazy" /></div>
-							<div class="body">
-								<h3>Blog Site</h3>
-								<p class="meta">2023 · Flask</p>
-								<p class="desc">A fully functional blog with posts, users and comments.</p>
-								<ul class="chips"><li>Python</li><li>Flask</li><li>SQLAlchemy</li></ul>
-								<div class="links">
-								<a href="https://github.com/yogarajalakshmi-s/blog-site" target="_blank" rel="noopener"><i class="fab fa-github"></i> GitHub</a>
-								</div>
-							</div>
-						</article>
-						<article class="card project" data-filter="web">
-							<div class="media"><img src="../images/spotify.jpg" alt="" loading="lazy" /></div>
-							<div class="body">
-								<h3>Private Spotify Playlist</h3>
-								<p class="meta">2023 · Python</p>
-								<p class="desc">Scrapes the Billboard charts for any date and builds a private Spotify playlist from them.</p>
-								<ul class="chips"><li>Python</li><li>Web scraping</li><li>Spotipy</li></ul>
-								<div class="links">
-								<a href="https://github.com/yogarajalakshmi-s/private-spotify-playlist" target="_blank" rel="noopener"><i class="fab fa-github"></i> GitHub</a>
-								</div>
-							</div>
-						</article>
-						<article class="card project" data-filter="web">
-							<div class="media"><img src="../images/tts.jpg" alt="" loading="lazy" /></div>
-							<div class="body">
-								<h3>Text-to-Speech Converter</h3>
-								<p class="meta">2023 · Python</p>
-								<p class="desc">Desktop GUI that converts text to speech with Google TTS.</p>
-								<ul class="chips"><li>Python</li><li>Tkinter</li><li>gTTS</li></ul>
-								<div class="links">
-								<a href="https://github.com/yogarajalakshmi-s/text-to-speech-converter" target="_blank" rel="noopener"><i class="fab fa-github"></i> GitHub</a>
-								</div>
-							</div>
-						</article>
-						<article class="card project" data-filter="web">
-							<div class="media"><img src="../images/color palette.jpg" alt="" loading="lazy" /></div>
-							<div class="body">
-								<h3>Image Colour Palette Generator</h3>
-								<p class="meta">2023 · Flask</p>
-								<p class="desc">Upload an image and get its dominant colour palette.</p>
-								<ul class="chips"><li>Python</li><li>Flask</li><li>NumPy</li></ul>
-								<div class="links">
-								<a href="https://github.com/yogarajalakshmi-s/colour-palette-generator" target="_blank" rel="noopener"><i class="fab fa-github"></i> GitHub</a>
-								</div>
-							</div>
-						</article>
-						<article class="card project" data-filter="web">
-							<div class="media"><img src="../images/todo.jpg" alt="" loading="lazy" /></div>
-							<div class="body">
-								<h3>Todo List Manager</h3>
-								<p class="meta">2023 · Flask</p>
-								<p class="desc">Todo manager with persistent storage and a Bootstrap UI.</p>
-								<ul class="chips"><li>Flask</li><li>SQLAlchemy</li><li>Bootstrap</li></ul>
-								<div class="links">
-								<a href="https://github.com/yogarajalakshmi-s/todo-manager" target="_blank" rel="noopener"><i class="fab fa-github"></i> GitHub</a>
-								</div>
-							</div>
-						</article>
-						<article class="card project" data-filter="web">
-							<div class="media"><img src="../images/plane.jpg" alt="" loading="lazy" /></div>
-							<div class="body">
-								<h3>Flight Deal Notifier</h3>
-								<p class="meta">2023 · Python</p>
-								<p class="desc">Tracks flight prices and emails you when a fare drops below your target.</p>
-								<ul class="chips"><li>Python</li><li>Tequila API</li><li>Sheety</li></ul>
-								<div class="links">
-								<a href="https://github.com/yogarajalakshmi-s/flight-deal-finder" target="_blank" rel="noopener"><i class="fab fa-github"></i> GitHub</a>
-								</div>
-							</div>
-						</article>
-						<article class="card project" data-filter="web">
-							<div class="media"><img src="../images/password-storage.jpg" alt="" loading="lazy" /></div>
-							<div class="body">
-								<h3>Password Manager</h3>
-								<p class="meta">2023 · Python</p>
-								<p class="desc">Desktop password generator and vault.</p>
-								<ul class="chips"><li>Python</li><li>Tkinter</li><li>JSON</li></ul>
-								<div class="links">
-								<a href="https://github.com/yogarajalakshmi-s/tkinter-gui-local-projects/tree/password-generator" target="_blank" rel="noopener"><i class="fab fa-github"></i> GitHub</a>
-								</div>
-							</div>
-						</article>
-						<article class="card project" data-filter="web">
-							<div class="media"><img src="../images/crypto-currency.jpg" alt="" loading="lazy" /></div>
-							<div class="body">
-								<h3>Cryptocurrency Price</h3>
-								<p class="meta">2023 · Python</p>
-								<p class="desc">Website showing the current rate of any cryptocurrency.</p>
-								<ul class="chips"><li>Python</li><li>Flask</li><li>REST API</li></ul>
-								<div class="links">
-								<a href="https://github.com/yogarajalakshmi-s/crypto-currency-price" target="_blank" rel="noopener"><i class="fab fa-github"></i> GitHub</a>
-								</div>
-							</div>
-						</article>
-						<article class="card project" data-filter="web">
-							<div class="media"><img src="../images/twitter.jpg" alt="" loading="lazy" /></div>
-							<div class="body">
-								<h3>Twitter (X) Bot</h3>
-								<p class="meta">2023 · Python</p>
-								<p class="desc">Selenium bot that automates posting on Twitter (X).</p>
-								<ul class="chips"><li>Python</li><li>Selenium</li></ul>
-								<div class="links">
-								<a href="https://github.com/yogarajalakshmi-s/selenium-webdriver-projects/tree/twitter-bot" target="_blank" rel="noopener"><i class="fab fa-github"></i> GitHub</a>
-								</div>
-							</div>
-						</article>
-					</div>
-				</section>
-				<section class="project-section" id="data-analysis">
-					<h2 class="section-title">Data analysis</h2>
-					<div class="project-grid">
-						<article class="card project" data-filter="data">
-							<div class="media"><img src="../images/programming.jpg" alt="" loading="lazy" /></div>
-							<div class="body">
-								<h3>Popular Programming Languages</h3>
-								<p class="meta">2023 · Pandas</p>
-								<p class="desc">Trends in programming-language popularity from Stack Overflow data.</p>
-								<ul class="chips"><li>Pandas</li><li>Matplotlib</li></ul>
-								<div class="links">
-								<a href="https://github.com/yogarajalakshmi-s/data-science-projects/tree/popular-languages" target="_blank" rel="noopener"><i class="fab fa-github"></i> GitHub</a>
-								</div>
-							</div>
-						</article>
-						<article class="card project" data-filter="data">
-							<div class="media"><img src="../images/job.jpg" alt="" loading="lazy" /></div>
-							<div class="body">
-								<h3>College Majors vs Salary</h3>
-								<p class="meta">2023 · Pandas</p>
-								<p class="desc">Which college majors pay off, compared by salary data.</p>
-								<ul class="chips"><li>Pandas</li></ul>
-								<div class="links">
-								<a href="https://github.com/yogarajalakshmi-s/data-science-projects" target="_blank" rel="noopener"><i class="fab fa-github"></i> GitHub</a>
-								</div>
-							</div>
-						</article>
-						<article class="card project" data-filter="data">
-							<div class="media"><img src="../images/boston.jpg" alt="" loading="lazy" /></div>
-							<div class="body">
-								<h3>Boston House Price Valuation</h3>
-								<p class="meta">2023 · scikit-learn</p>
-								<p class="desc">Regression model for 1970s Boston house prices.</p>
-								<ul class="chips"><li>scikit-learn</li><li>Seaborn</li></ul>
-								<div class="links">
-								<a href="https://github.com/yogarajalakshmi-s/data-science-projects/tree/boston-house-price-valuation" target="_blank" rel="noopener"><i class="fab fa-github"></i> GitHub</a>
-								</div>
-							</div>
-						</article>
-						<article class="card project" data-filter="data">
-							<div class="media"><img src="../images/dr.semmelweis.jpg" alt="" loading="lazy" /></div>
-							<div class="body">
-								<h3>Dr. Semmelweis Clinical Data</h3>
-								<p class="meta">2023 · Pandas</p>
-								<p class="desc">Analysing the data that showed handwashing saves lives.</p>
-								<ul class="chips"><li>Pandas</li><li>Plotly</li></ul>
-								<div class="links">
-								<a href="https://github.com/yogarajalakshmi-s/data-science-projects/tree/semmelweis-data-analysis" target="_blank" rel="noopener"><i class="fab fa-github"></i> GitHub</a>
-								</div>
-							</div>
-						</article>
-						<article class="card project" data-filter="data">
-							<div class="media"><img src="../images/google.jpg" alt="" loading="lazy" /></div>
-							<div class="body">
-								<h3>Google Trends Analysis</h3>
-								<p class="meta">2023 · Pandas</p>
-								<p class="desc">Search trends compared with real-world time series.</p>
-								<ul class="chips"><li>Pandas</li><li>Matplotlib</li></ul>
-								<div class="links">
-								<a href="https://github.com/yogarajalakshmi-s/data-science-projects/tree/google-trends-data" target="_blank" rel="noopener"><i class="fab fa-github"></i> GitHub</a>
-								</div>
-							</div>
-						</article>
-						<article class="card project" data-filter="data">
-							<div class="media"><img src="../images/play-store.jpg" alt="" loading="lazy" /></div>
-							<div class="body">
-								<h3>Google Play Store Apps</h3>
-								<p class="meta">2023 · Plotly</p>
-								<p class="desc">Ratings, installs and pricing across the Play Store.</p>
-								<ul class="chips"><li>Pandas</li><li>Plotly</li></ul>
-								<div class="links">
-								<a href="https://github.com/yogarajalakshmi-s/data-science-projects/tree/google_play_store_data_analysis" target="_blank" rel="noopener"><i class="fab fa-github"></i> GitHub</a>
-								</div>
-							</div>
-						</article>
-						<article class="card project" data-filter="data">
-							<div class="media"><img src="../images/nobel-prize.jpg" alt="" loading="lazy" /></div>
-							<div class="body">
-								<h3>Nobel Prize Winners</h3>
-								<p class="meta">2023 · Plotly</p>
-								<p class="desc">A century of Nobel laureates by country, field and gender.</p>
-								<ul class="chips"><li>Pandas</li><li>Plotly</li></ul>
-								<div class="links">
-								<a href="https://github.com/yogarajalakshmi-s/data-science-projects/tree/nobel-prize-analysis" target="_blank" rel="noopener"><i class="fab fa-github"></i> GitHub</a>
-								</div>
-							</div>
-						</article>
-						<article class="card project" data-filter="data">
-							<div class="media"><img src="../images/lego.jpg" alt="" loading="lazy" /></div>
-							<div class="body">
-								<h3>LEGO Product Analysis</h3>
-								<p class="meta">2023 · Pandas</p>
-								<p class="desc">How LEGO sets and themes changed over the decades.</p>
-								<ul class="chips"><li>Pandas</li><li>Matplotlib</li></ul>
-								<div class="links">
-								<a href="https://github.com/yogarajalakshmi-s/data-science-projects/tree/lego-data-analysis" target="_blank" rel="noopener"><i class="fab fa-github"></i> GitHub</a>
-								</div>
-							</div>
-						</article>
-						<article class="card project" data-filter="data">
-							<div class="media"><img src="../images/movie.jpg" alt="" loading="lazy" /></div>
-							<div class="body">
-								<h3>Movie Budget vs Revenue</h3>
-								<p class="meta">2023 · scikit-learn</p>
-								<p class="desc">Does a bigger budget mean a bigger box office? A regression study.</p>
-								<ul class="chips"><li>scikit-learn</li><li>Seaborn</li></ul>
-								<div class="links">
-								<a href="https://github.com/yogarajalakshmi-s/data-science-projects/tree/movie-budget-revenue-analysis" target="_blank" rel="noopener"><i class="fab fa-github"></i> GitHub</a>
-								</div>
-							</div>
-						</article>
-					</div>
-				</section>
-				<section class="project-section" id="games">
-					<h2 class="section-title">Games &amp; fun tools</h2>
-					<div class="project-grid">
-						<article class="card project" data-filter="games">
-							<div class="media"><img src="../images/pomodoro.jpg" alt="" loading="lazy" /></div>
-							<div class="body">
-								<h3>Pomodoro Timer</h3>
-								<p class="meta">2023 · Tkinter</p>
-								<p class="desc">A Pomodoro app for focused work sessions.</p>
-								<ul class="chips"><li>Python</li><li>Tkinter</li></ul>
-								<div class="links">
-								<a href="https://github.com/yogarajalakshmi-s/tkinter-gui-local-projects/tree/pomodoro-gui-application" target="_blank" rel="noopener"><i class="fab fa-github"></i> GitHub</a>
-								</div>
-							</div>
-						</article>
-						<article class="card project" data-filter="games">
-							<div class="media"><img src="../images/flashcard.png" alt="" loading="lazy" /></div>
-							<div class="body">
-								<h3>Flashcard App</h3>
-								<p class="meta">2023 · Tkinter</p>
-								<p class="desc">Flashcards for learning a new language.</p>
-								<ul class="chips"><li>Python</li><li>Tkinter</li><li>Pandas</li></ul>
-								<div class="links">
-								<a href="https://github.com/yogarajalakshmi-s/tkinter-gui-local-projects/tree/flashcard-app" target="_blank" rel="noopener"><i class="fab fa-github"></i> GitHub</a>
-								</div>
-							</div>
-						</article>
-						<article class="card project" data-filter="games">
-							<div class="media"><img src="../images/typing.jpg" alt="" loading="lazy" /></div>
-							<div class="body">
-								<h3>Typing Speed Test</h3>
-								<p class="meta">2023 · Python</p>
-								<p class="desc">Measures how many words you type correctly in five minutes.</p>
-								<ul class="chips"><li>Python</li><li>Tkinter</li></ul>
-								<div class="links">
-								<a href="https://github.com/yogarajalakshmi-s/typing-speed-calculator" target="_blank" rel="noopener"><i class="fab fa-github"></i> GitHub</a>
-								</div>
-							</div>
-						</article>
-						<article class="card project" data-filter="games">
-							<div class="media"><img src="../images/iss.jpg" alt="" loading="lazy" /></div>
-							<div class="body">
-								<h3>ISS Notifier</h3>
-								<p class="meta">2023 · Python</p>
-								<p class="desc">Emails you when the International Space Station is overhead.</p>
-								<ul class="chips"><li>Python</li><li>REST API</li><li>SMTP</li></ul>
-								<div class="links">
-								<a href="https://github.com/yogarajalakshmi-s/iss-tracker" target="_blank" rel="noopener"><i class="fab fa-github"></i> GitHub</a>
-								</div>
-							</div>
-						</article>
-						<article class="card project" data-filter="games">
-							<div class="media"><img src="../images/arcade-game.jpg" alt="" loading="lazy" /></div>
-							<div class="body">
-								<h3>Arcade Game</h3>
-								<p class="meta">2023 · Turtle</p>
-								<p class="desc">A childhood-classic arcade game in Turtle graphics.</p>
-								<ul class="chips"><li>Python</li><li>Turtle</li></ul>
-								<div class="links">
-								<a href="https://github.com/yogarajalakshmi-s/arcade-game" target="_blank" rel="noopener"><i class="fab fa-github"></i> GitHub</a>
-								</div>
-							</div>
-						</article>
-						<article class="card project" data-filter="games">
-							<div class="media"><img src="../images/breakout-game.jpg" alt="" loading="lazy" /></div>
-							<div class="body">
-								<h3>Breakout</h3>
-								<p class="meta">2023 · Turtle</p>
-								<p class="desc">The 80s brick-breaking hit, rebuilt in Python.</p>
-								<ul class="chips"><li>Python</li><li>Turtle</li></ul>
-								<div class="links">
-								<a href="https://github.com/yogarajalakshmi-s/80s-hit-breakout-game" target="_blank" rel="noopener"><i class="fab fa-github"></i> GitHub</a>
-								</div>
-							</div>
-						</article>
-						<article class="card project" data-filter="games">
-							<div class="media"><img src="../images/snake-game.jpg" alt="" loading="lazy" /></div>
-							<div class="body">
-								<h3>Snake</h3>
-								<p class="meta">2023 · Turtle</p>
-								<p class="desc">The classic 90s snake game.</p>
-								<ul class="chips"><li>Python</li><li>Turtle</li></ul>
-								<div class="links">
-								<a href="https://github.com/yogarajalakshmi-s/local_projects/tree/snake-game" target="_blank" rel="noopener"><i class="fab fa-github"></i> GitHub</a>
-								</div>
-							</div>
-						</article>
-					</div>
-				</section>
+				<!-- Main -->
+					<div id="main">
+						<section class="post">
+						<header class="page-intro">
+							<h2>Projects</h2>
+							<p>AI infrastructure, distributed systems, ML research, full-stack apps and a few games. Every card links to its code; some also have a live demo.</p>
+						</header>
 
-				<p style="text-align:center; margin-top:48px;">
-					<a href="https://github.com/yogarajalakshmi-s?tab=repositories" target="_blank" rel="noopener" class="btn"><i class="fab fa-github"></i> See all repositories on GitHub</a>
-				</p>
+						<ul class="filter-bar" role="toolbar" aria-label="Filter projects">
+							<li><button class="active" data-filter="all">All</button></li>
+							<li><button data-filter="recent">Recent</button></li>
+							<li><button data-filter="ai">AI / ML</button></li>
+							<li><button data-filter="systems">Systems</button></li>
+							<li><button data-filter="web">Web apps</button></li>
+							<li><button data-filter="data">Data</button></li>
+							<li><button data-filter="oss">Open source</button></li>
+							<li><button data-filter="games">Games</button></li>
+						</ul>
+
+						<section class="project-section" id="recent">
+							<h3 class="section-title">Recent work · 2025–2026</h3>
+							<div class="project-grid">
+								<article class="card" data-filter="ai systems recent">
+									<div class="media icon-media g-2 icon solid fa-notes-medical" aria-hidden="true"></div>
+									<div class="body">
+										<h3>Orderly <span class="badge-new">New</span></h3>
+										<p class="meta">Dec 2026 · Python</p>
+										<p class="desc">Reliable execution and reconciliation for AI agents that write orders into EMRs. When an order request times out, Orderly works out whether it landed, so a patient never gets a duplicate or a missing order.</p>
+										<ul class="tags"><li>Python</li><li>AI agents</li><li>Healthcare</li><li>Idempotency</li></ul>
+										<div class="links"><a href="https://github.com/yogarajalakshmi-s/orderly" target="_blank" rel="noopener" class="icon brands fa-github">GitHub</a> <a href="https://34-73-41-248.sslip.io" target="_blank" rel="noopener" class="icon solid fa-external-link-alt">Live demo</a></div>
+									</div>
+								</article>
+								<article class="card" data-filter="data recent">
+									<div class="media icon-media g-4 icon solid fa-bolt" aria-hidden="true"></div>
+									<div class="body">
+										<h3>IEX Energy Data Lake <span class="badge-new">New</span></h3>
+										<p class="meta">Nov 2026 · Python</p>
+										<p class="desc">A point-in-time-aware Bronze/Silver/Gold data lake for forecasting the Indian Energy Exchange day-ahead clearing price, joining 15-minute market data with GFS forecasts and ERA5 weather.</p>
+										<ul class="tags"><li>Python</li><li>Data engineering</li><li>Medallion architecture</li><li>Weather data</li></ul>
+										<div class="links"><a href="https://github.com/yogarajalakshmi-s/iex-energy-data-lake" target="_blank" rel="noopener" class="icon brands fa-github">GitHub</a></div>
+									</div>
+								</article>
+								<article class="card" data-filter="ai systems recent">
+									<div class="media icon-media g-1 icon solid fa-network-wired" aria-hidden="true"></div>
+									<div class="body">
+										<h3>InferMesh <span class="badge-new">New</span></h3>
+										<p class="meta">Oct 2026 · Python</p>
+										<p class="desc">A distributed AI inference control plane: resource-aware routing, scheduling, admission control and fault tolerance across heterogeneous model-serving backends.</p>
+										<ul class="tags"><li>Python</li><li>FastAPI</li><li>asyncio</li><li>Docker</li><li>Distributed systems</li></ul>
+										<div class="links"><a href="https://github.com/yogarajalakshmi-s/infermesh" target="_blank" rel="noopener" class="icon brands fa-github">GitHub</a></div>
+									</div>
+								</article>
+								<article class="card" data-filter="ai web recent">
+									<div class="media icon-media g-3 icon solid fa-microphone-alt" aria-hidden="true"></div>
+									<div class="body">
+										<h3>TwinMind Live Suggestions <span class="badge-new">New</span></h3>
+										<p class="meta">Apr 2026 · TypeScript</p>
+										<p class="desc">A live meeting copilot that transcribes your mic in real time and surfaces three useful suggestions every 30 seconds: questions to ask, talking points and fact-checks.</p>
+										<ul class="tags"><li>React</li><li>TypeScript</li><li>Express</li><li>Whisper</li><li>LLMs</li></ul>
+										<div class="links"><a href="https://github.com/yogarajalakshmi-s/twinmind-web-app" target="_blank" rel="noopener" class="icon brands fa-github">GitHub</a> <a href="https://twinmind-web-app.vercel.app" target="_blank" rel="noopener" class="icon solid fa-external-link-alt">Live demo</a></div>
+									</div>
+								</article>
+								<article class="card" data-filter="ai recent">
+									<div class="media icon-media g-6 icon solid fa-brain" aria-hidden="true"></div>
+									<div class="body">
+										<h3>RLHF Mini Pipeline</h3>
+										<p class="meta">Dec 2025 · Python</p>
+										<p class="desc">An end-to-end preference-learning pipeline on small open-source LMs (reward model, PPO and DPO) built to study reward hacking and over-optimisation.</p>
+										<ul class="tags"><li>PyTorch</li><li>Transformers</li><li>TRL</li><li>PPO / DPO</li></ul>
+										<div class="links"><a href="https://github.com/yogarajalakshmi-s/rlhf-mini-pipeline" target="_blank" rel="noopener" class="icon brands fa-github">GitHub</a></div>
+									</div>
+								</article>
+								<article class="card" data-filter="ai recent">
+									<div class="media icon-media g-5 icon solid fa-flask" aria-hidden="true"></div>
+									<div class="body">
+										<h3>LLM Failure Modes</h3>
+										<p class="meta">Dec 2025 · Research</p>
+										<p class="desc">Controlled experiments on how open-source LLMs break under prompt rephrasing, distribution shift and decoding changes, across LLaMA and Mistral model families.</p>
+										<ul class="tags"><li>LLMs</li><li>Evaluation</li><li>LLaMA</li><li>Mistral</li></ul>
+										<div class="links"><a href="https://github.com/yogarajalakshmi-s/llm-failure-modes" target="_blank" rel="noopener" class="icon brands fa-github">GitHub</a></div>
+									</div>
+								</article>
+								<article class="card" data-filter="systems recent">
+									<div class="media icon-media g-8 icon solid fa-signature" aria-hidden="true"></div>
+									<div class="body">
+										<h3>Signature Scheme Decision Tree</h3>
+										<p class="meta">Dec 2025 · Python</p>
+										<p class="desc">An interactive CLI that helps non-experts pick a digital signature scheme by asking a few adaptive questions about size, speed and security trade-offs.</p>
+										<ul class="tags"><li>Python</li><li>Cryptography</li><li>CLI</li></ul>
+										<div class="links"><a href="https://github.com/yogarajalakshmi-s/decision-tree-assistant" target="_blank" rel="noopener" class="icon brands fa-github">GitHub</a></div>
+									</div>
+								</article>
+								<article class="card" data-filter="systems recent">
+									<div class="media icon-media g-5 icon solid fa-terminal" aria-hidden="true"></div>
+									<div class="body">
+										<h3>mysh: Custom Linux Shell</h3>
+										<p class="meta">May 2025 · C</p>
+										<p class="desc">A Unix shell written in C with built-ins, piping, I/O redirection, background jobs and signal handling.</p>
+										<ul class="tags"><li>C</li><li>Linux</li><li>Processes</li><li>Systems programming</li></ul>
+										<div class="links"><a href="https://github.com/yogarajalakshmi-s/custom-linux-shell" target="_blank" rel="noopener" class="icon brands fa-github">GitHub</a></div>
+									</div>
+								</article>
+								<article class="card" data-filter="data systems recent">
+									<div class="media icon-media g-7 icon solid fa-spider" aria-hidden="true"></div>
+									<div class="body">
+										<h3>Scrapy Job Ingestion Pipeline</h3>
+										<p class="meta">Apr 2025 · Python</p>
+										<p class="desc">A containerised ingestion pipeline that scrapes job data with Scrapy, stores it in MongoDB and deduplicates with Redis.</p>
+										<ul class="tags"><li>Scrapy</li><li>MongoDB</li><li>Redis</li><li>Docker Compose</li></ul>
+										<div class="links"><a href="https://github.com/yogarajalakshmi-s/canaria-project" target="_blank" rel="noopener" class="icon brands fa-github">GitHub</a></div>
+									</div>
+								</article>
+								<article class="card" data-filter="ai recent">
+									<div class="media icon-media g-1 icon solid fa-layer-group" aria-hidden="true"></div>
+									<div class="body">
+										<h3>ResNet on CIFAR-10</h3>
+										<p class="meta">Mar 2025 · PyTorch</p>
+										<p class="desc">A modified ResNet designed and trained from scratch under a 5M-parameter budget, using augmentation, dropout and learning-rate scheduling.</p>
+										<ul class="tags"><li>PyTorch</li><li>Deep learning</li><li>CNNs</li></ul>
+										<div class="links"><a href="https://github.com/yogarajalakshmi-s/dl-project-1-resnet-model" target="_blank" rel="noopener" class="icon brands fa-github">GitHub</a></div>
+									</div>
+								</article>
+								<article class="card" data-filter="ai data recent">
+									<div class="media icon-media g-2 icon solid fa-microscope" aria-hidden="true"></div>
+									<div class="body">
+										<h3>Lung Cancer Tissue Classification</h3>
+										<p class="meta">Jan 2025 · Python</p>
+										<p class="desc">An ensemble of SVM, XGBoost and Random Forest that classifies 15,000 histopathology images into three tissue types; XGBoost reached 99.3% accuracy.</p>
+										<ul class="tags"><li>scikit-learn</li><li>XGBoost</li><li>Computer vision</li></ul>
+										<div class="links"><a href="https://github.com/yogarajalakshmi-s/lung-cancer-images-detection" target="_blank" rel="noopener" class="icon brands fa-github">GitHub</a></div>
+									</div>
+								</article>
+								<article class="card" data-filter="web recent">
+									<div class="media icon-media g-8 icon solid fa-chart-line" aria-hidden="true"></div>
+									<div class="body">
+										<h3>Value Glance</h3>
+										<p class="meta">Jan 2025 · React + Flask</p>
+										<p class="desc">A financial data app for filtering and sorting Apple&#x27;s annual income-statement metrics, built on the Financial Modeling Prep API.</p>
+										<ul class="tags"><li>React</li><li>Tailwind CSS</li><li>Flask</li><li>REST API</li></ul>
+										<div class="links"><a href="https://github.com/yogarajalakshmi-s/value-glance-app" target="_blank" rel="noopener" class="icon brands fa-github">GitHub</a> <a href="https://value-glance-mkvks3rg9-yoga-sathyanarayanans-projects.vercel.app/" target="_blank" rel="noopener" class="icon solid fa-external-link-alt">Live demo</a></div>
+									</div>
+								</article>
+							</div>
+						</section>
+						<section class="project-section" id="open-source">
+							<h3 class="section-title">Open-source contributions</h3>
+							<div class="project-grid">
+								<article class="card" data-filter="oss systems recent">
+									<div class="media icon-media g-2 icon solid fa-server" aria-hidden="true"></div>
+									<div class="body">
+										<h3>nginx / nginx-gateway-fabric</h3>
+										<p class="meta">Merged Jun 2026 · Go</p>
+										<p class="desc">Made the least_time load-balancing method available in the open-source build and updated the default load-balancing methods.</p>
+										<ul class="tags"><li>Go</li><li>Kubernetes</li><li>Gateway API</li></ul>
+										<div class="links"><a href="https://github.com/nginx/nginx-gateway-fabric/pull/5381" target="_blank" rel="noopener" class="icon solid fa-code-branch">Pull request</a></div>
+									</div>
+								</article>
+								<article class="card" data-filter="oss recent">
+									<div class="media icon-media g-1 icon solid fa-cubes" aria-hidden="true"></div>
+									<div class="body">
+										<h3>kubeflow / sdk</h3>
+										<p class="meta">Merged Jun 2026 · Python</p>
+										<p class="desc">Fixed CI tooling that dropped header comments when update_overrides ran more than once.</p>
+										<ul class="tags"><li>Python</li><li>CI</li><li>Kubeflow</li></ul>
+										<div class="links"><a href="https://github.com/kubeflow/sdk/pull/503" target="_blank" rel="noopener" class="icon solid fa-code-branch">Pull request</a></div>
+									</div>
+								</article>
+								<article class="card" data-filter="oss systems recent">
+									<div class="media icon-media g-6 icon solid fa-box" aria-hidden="true"></div>
+									<div class="body">
+										<h3>canonical / lxd</h3>
+										<p class="meta">Merged May 2026 · Go</p>
+										<p class="desc">Fixed the lxc image list architecture filter so it matches the values the CLI displays.</p>
+										<ul class="tags"><li>Go</li><li>CLI</li><li>Containers</li></ul>
+										<div class="links"><a href="https://github.com/canonical/lxd/pull/18292" target="_blank" rel="noopener" class="icon solid fa-code-branch">Pull request</a></div>
+									</div>
+								</article>
+							</div>
+						</section>
+						<section class="project-section" id="web-apps">
+							<h3 class="section-title">Web &amp; desktop apps</h3>
+							<div class="project-grid">
+								<article class="card" data-filter="web">
+									<div class="media"><img src="../images/restaurant.jpg" alt="" loading="lazy" /></div>
+									<div class="body">
+										<h3>CERN | Restaurant App</h3>
+										<p class="meta">2023 · Vue</p>
+										<p class="desc">Full-stack restaurant ordering app built for the Origin full-stack challenge.</p>
+										<ul class="tags"><li>Vue</li><li>Full stack</li></ul>
+										<div class="links"><a href="https://github.com/yogarajalakshmi-s/origin-full-stack-restaurant-challenge" target="_blank" rel="noopener" class="icon brands fa-github">GitHub</a></div>
+									</div>
+								</article>
+								<article class="card" data-filter="web">
+									<div class="media"><img src="../images/blog.jpg" alt="" loading="lazy" /></div>
+									<div class="body">
+										<h3>Blog Site</h3>
+										<p class="meta">2023 · Flask</p>
+										<p class="desc">A fully functional blog with posts, users and comments.</p>
+										<ul class="tags"><li>Python</li><li>Flask</li><li>SQLAlchemy</li></ul>
+										<div class="links"><a href="https://github.com/yogarajalakshmi-s/blog-site" target="_blank" rel="noopener" class="icon brands fa-github">GitHub</a></div>
+									</div>
+								</article>
+								<article class="card" data-filter="web">
+									<div class="media"><img src="../images/spotify.jpg" alt="" loading="lazy" /></div>
+									<div class="body">
+										<h3>Private Spotify Playlist</h3>
+										<p class="meta">2023 · Python</p>
+										<p class="desc">Scrapes the Billboard charts for any date and builds a private Spotify playlist from them.</p>
+										<ul class="tags"><li>Python</li><li>Web scraping</li><li>Spotipy</li></ul>
+										<div class="links"><a href="https://github.com/yogarajalakshmi-s/private-spotify-playlist" target="_blank" rel="noopener" class="icon brands fa-github">GitHub</a></div>
+									</div>
+								</article>
+								<article class="card" data-filter="web">
+									<div class="media"><img src="../images/tts.jpg" alt="" loading="lazy" /></div>
+									<div class="body">
+										<h3>Text-to-Speech Converter</h3>
+										<p class="meta">2023 · Python</p>
+										<p class="desc">Desktop GUI that converts text to speech with Google TTS.</p>
+										<ul class="tags"><li>Python</li><li>Tkinter</li><li>gTTS</li></ul>
+										<div class="links"><a href="https://github.com/yogarajalakshmi-s/text-to-speech-converter" target="_blank" rel="noopener" class="icon brands fa-github">GitHub</a></div>
+									</div>
+								</article>
+								<article class="card" data-filter="web">
+									<div class="media"><img src="../images/color palette.jpg" alt="" loading="lazy" /></div>
+									<div class="body">
+										<h3>Image Colour Palette Generator</h3>
+										<p class="meta">2023 · Flask</p>
+										<p class="desc">Upload an image and get its dominant colour palette.</p>
+										<ul class="tags"><li>Python</li><li>Flask</li><li>NumPy</li></ul>
+										<div class="links"><a href="https://github.com/yogarajalakshmi-s/colour-palette-generator" target="_blank" rel="noopener" class="icon brands fa-github">GitHub</a></div>
+									</div>
+								</article>
+								<article class="card" data-filter="web">
+									<div class="media"><img src="../images/todo.jpg" alt="" loading="lazy" /></div>
+									<div class="body">
+										<h3>Todo List Manager</h3>
+										<p class="meta">2023 · Flask</p>
+										<p class="desc">Todo manager with persistent storage and a Bootstrap UI.</p>
+										<ul class="tags"><li>Flask</li><li>SQLAlchemy</li><li>Bootstrap</li></ul>
+										<div class="links"><a href="https://github.com/yogarajalakshmi-s/todo-manager" target="_blank" rel="noopener" class="icon brands fa-github">GitHub</a></div>
+									</div>
+								</article>
+								<article class="card" data-filter="web">
+									<div class="media"><img src="../images/plane.jpg" alt="" loading="lazy" /></div>
+									<div class="body">
+										<h3>Flight Deal Notifier</h3>
+										<p class="meta">2023 · Python</p>
+										<p class="desc">Tracks flight prices and emails you when a fare drops below your target.</p>
+										<ul class="tags"><li>Python</li><li>Tequila API</li><li>Sheety</li></ul>
+										<div class="links"><a href="https://github.com/yogarajalakshmi-s/flight-deal-finder" target="_blank" rel="noopener" class="icon brands fa-github">GitHub</a></div>
+									</div>
+								</article>
+								<article class="card" data-filter="web">
+									<div class="media"><img src="../images/password-storage.jpg" alt="" loading="lazy" /></div>
+									<div class="body">
+										<h3>Password Manager</h3>
+										<p class="meta">2023 · Python</p>
+										<p class="desc">Desktop password generator and vault.</p>
+										<ul class="tags"><li>Python</li><li>Tkinter</li><li>JSON</li></ul>
+										<div class="links"><a href="https://github.com/yogarajalakshmi-s/tkinter-gui-local-projects/tree/password-generator" target="_blank" rel="noopener" class="icon brands fa-github">GitHub</a></div>
+									</div>
+								</article>
+								<article class="card" data-filter="web">
+									<div class="media"><img src="../images/crypto-currency.jpg" alt="" loading="lazy" /></div>
+									<div class="body">
+										<h3>Cryptocurrency Price</h3>
+										<p class="meta">2023 · Python</p>
+										<p class="desc">Website showing the current rate of any cryptocurrency.</p>
+										<ul class="tags"><li>Python</li><li>Flask</li><li>REST API</li></ul>
+										<div class="links"><a href="https://github.com/yogarajalakshmi-s/crypto-currency-price" target="_blank" rel="noopener" class="icon brands fa-github">GitHub</a></div>
+									</div>
+								</article>
+								<article class="card" data-filter="web">
+									<div class="media"><img src="../images/twitter.jpg" alt="" loading="lazy" /></div>
+									<div class="body">
+										<h3>Twitter (X) Bot</h3>
+										<p class="meta">2023 · Python</p>
+										<p class="desc">Selenium bot that automates posting on Twitter (X).</p>
+										<ul class="tags"><li>Python</li><li>Selenium</li></ul>
+										<div class="links"><a href="https://github.com/yogarajalakshmi-s/selenium-webdriver-projects/tree/twitter-bot" target="_blank" rel="noopener" class="icon brands fa-github">GitHub</a></div>
+									</div>
+								</article>
+							</div>
+						</section>
+						<section class="project-section" id="data-analysis">
+							<h3 class="section-title">Data analysis</h3>
+							<div class="project-grid">
+								<article class="card" data-filter="data">
+									<div class="media"><img src="../images/programming.jpg" alt="" loading="lazy" /></div>
+									<div class="body">
+										<h3>Popular Programming Languages</h3>
+										<p class="meta">2023 · Pandas</p>
+										<p class="desc">Trends in programming-language popularity from Stack Overflow data.</p>
+										<ul class="tags"><li>Pandas</li><li>Matplotlib</li></ul>
+										<div class="links"><a href="https://github.com/yogarajalakshmi-s/data-science-projects/tree/popular-languages" target="_blank" rel="noopener" class="icon brands fa-github">GitHub</a></div>
+									</div>
+								</article>
+								<article class="card" data-filter="data">
+									<div class="media"><img src="../images/job.jpg" alt="" loading="lazy" /></div>
+									<div class="body">
+										<h3>College Majors vs Salary</h3>
+										<p class="meta">2023 · Pandas</p>
+										<p class="desc">Which college majors pay off, compared by salary data.</p>
+										<ul class="tags"><li>Pandas</li></ul>
+										<div class="links"><a href="https://github.com/yogarajalakshmi-s/data-science-projects" target="_blank" rel="noopener" class="icon brands fa-github">GitHub</a></div>
+									</div>
+								</article>
+								<article class="card" data-filter="data">
+									<div class="media"><img src="../images/boston.jpg" alt="" loading="lazy" /></div>
+									<div class="body">
+										<h3>Boston House Price Valuation</h3>
+										<p class="meta">2023 · scikit-learn</p>
+										<p class="desc">Regression model for 1970s Boston house prices.</p>
+										<ul class="tags"><li>scikit-learn</li><li>Seaborn</li></ul>
+										<div class="links"><a href="https://github.com/yogarajalakshmi-s/data-science-projects/tree/boston-house-price-valuation" target="_blank" rel="noopener" class="icon brands fa-github">GitHub</a></div>
+									</div>
+								</article>
+								<article class="card" data-filter="data">
+									<div class="media"><img src="../images/dr.semmelweis.jpg" alt="" loading="lazy" /></div>
+									<div class="body">
+										<h3>Dr. Semmelweis Clinical Data</h3>
+										<p class="meta">2023 · Pandas</p>
+										<p class="desc">Analysing the data that showed handwashing saves lives.</p>
+										<ul class="tags"><li>Pandas</li><li>Plotly</li></ul>
+										<div class="links"><a href="https://github.com/yogarajalakshmi-s/data-science-projects/tree/semmelweis-data-analysis" target="_blank" rel="noopener" class="icon brands fa-github">GitHub</a></div>
+									</div>
+								</article>
+								<article class="card" data-filter="data">
+									<div class="media"><img src="../images/google.jpg" alt="" loading="lazy" /></div>
+									<div class="body">
+										<h3>Google Trends Analysis</h3>
+										<p class="meta">2023 · Pandas</p>
+										<p class="desc">Search trends compared with real-world time series.</p>
+										<ul class="tags"><li>Pandas</li><li>Matplotlib</li></ul>
+										<div class="links"><a href="https://github.com/yogarajalakshmi-s/data-science-projects/tree/google-trends-data" target="_blank" rel="noopener" class="icon brands fa-github">GitHub</a></div>
+									</div>
+								</article>
+								<article class="card" data-filter="data">
+									<div class="media"><img src="../images/play-store.jpg" alt="" loading="lazy" /></div>
+									<div class="body">
+										<h3>Google Play Store Apps</h3>
+										<p class="meta">2023 · Plotly</p>
+										<p class="desc">Ratings, installs and pricing across the Play Store.</p>
+										<ul class="tags"><li>Pandas</li><li>Plotly</li></ul>
+										<div class="links"><a href="https://github.com/yogarajalakshmi-s/data-science-projects/tree/google_play_store_data_analysis" target="_blank" rel="noopener" class="icon brands fa-github">GitHub</a></div>
+									</div>
+								</article>
+								<article class="card" data-filter="data">
+									<div class="media"><img src="../images/nobel-prize.jpg" alt="" loading="lazy" /></div>
+									<div class="body">
+										<h3>Nobel Prize Winners</h3>
+										<p class="meta">2023 · Plotly</p>
+										<p class="desc">A century of Nobel laureates by country, field and gender.</p>
+										<ul class="tags"><li>Pandas</li><li>Plotly</li></ul>
+										<div class="links"><a href="https://github.com/yogarajalakshmi-s/data-science-projects/tree/nobel-prize-analysis" target="_blank" rel="noopener" class="icon brands fa-github">GitHub</a></div>
+									</div>
+								</article>
+								<article class="card" data-filter="data">
+									<div class="media"><img src="../images/lego.jpg" alt="" loading="lazy" /></div>
+									<div class="body">
+										<h3>LEGO Product Analysis</h3>
+										<p class="meta">2023 · Pandas</p>
+										<p class="desc">How LEGO sets and themes changed over the decades.</p>
+										<ul class="tags"><li>Pandas</li><li>Matplotlib</li></ul>
+										<div class="links"><a href="https://github.com/yogarajalakshmi-s/data-science-projects/tree/lego-data-analysis" target="_blank" rel="noopener" class="icon brands fa-github">GitHub</a></div>
+									</div>
+								</article>
+								<article class="card" data-filter="data">
+									<div class="media"><img src="../images/movie.jpg" alt="" loading="lazy" /></div>
+									<div class="body">
+										<h3>Movie Budget vs Revenue</h3>
+										<p class="meta">2023 · scikit-learn</p>
+										<p class="desc">Does a bigger budget mean a bigger box office? A regression study.</p>
+										<ul class="tags"><li>scikit-learn</li><li>Seaborn</li></ul>
+										<div class="links"><a href="https://github.com/yogarajalakshmi-s/data-science-projects/tree/movie-budget-revenue-analysis" target="_blank" rel="noopener" class="icon brands fa-github">GitHub</a></div>
+									</div>
+								</article>
+							</div>
+						</section>
+						<section class="project-section" id="games">
+							<h3 class="section-title">Games &amp; fun tools</h3>
+							<div class="project-grid">
+								<article class="card" data-filter="games">
+									<div class="media"><img src="../images/pomodoro.jpg" alt="" loading="lazy" /></div>
+									<div class="body">
+										<h3>Pomodoro Timer</h3>
+										<p class="meta">2023 · Tkinter</p>
+										<p class="desc">A Pomodoro app for focused work sessions.</p>
+										<ul class="tags"><li>Python</li><li>Tkinter</li></ul>
+										<div class="links"><a href="https://github.com/yogarajalakshmi-s/tkinter-gui-local-projects/tree/pomodoro-gui-application" target="_blank" rel="noopener" class="icon brands fa-github">GitHub</a></div>
+									</div>
+								</article>
+								<article class="card" data-filter="games">
+									<div class="media"><img src="../images/flashcard.png" alt="" loading="lazy" /></div>
+									<div class="body">
+										<h3>Flashcard App</h3>
+										<p class="meta">2023 · Tkinter</p>
+										<p class="desc">Flashcards for learning a new language.</p>
+										<ul class="tags"><li>Python</li><li>Tkinter</li><li>Pandas</li></ul>
+										<div class="links"><a href="https://github.com/yogarajalakshmi-s/tkinter-gui-local-projects/tree/flashcard-app" target="_blank" rel="noopener" class="icon brands fa-github">GitHub</a></div>
+									</div>
+								</article>
+								<article class="card" data-filter="games">
+									<div class="media"><img src="../images/typing.jpg" alt="" loading="lazy" /></div>
+									<div class="body">
+										<h3>Typing Speed Test</h3>
+										<p class="meta">2023 · Python</p>
+										<p class="desc">Measures how many words you type correctly in five minutes.</p>
+										<ul class="tags"><li>Python</li><li>Tkinter</li></ul>
+										<div class="links"><a href="https://github.com/yogarajalakshmi-s/typing-speed-calculator" target="_blank" rel="noopener" class="icon brands fa-github">GitHub</a></div>
+									</div>
+								</article>
+								<article class="card" data-filter="games">
+									<div class="media"><img src="../images/iss.jpg" alt="" loading="lazy" /></div>
+									<div class="body">
+										<h3>ISS Notifier</h3>
+										<p class="meta">2023 · Python</p>
+										<p class="desc">Emails you when the International Space Station is overhead.</p>
+										<ul class="tags"><li>Python</li><li>REST API</li><li>SMTP</li></ul>
+										<div class="links"><a href="https://github.com/yogarajalakshmi-s/iss-tracker" target="_blank" rel="noopener" class="icon brands fa-github">GitHub</a></div>
+									</div>
+								</article>
+								<article class="card" data-filter="games">
+									<div class="media"><img src="../images/arcade-game.jpg" alt="" loading="lazy" /></div>
+									<div class="body">
+										<h3>Arcade Game</h3>
+										<p class="meta">2023 · Turtle</p>
+										<p class="desc">A childhood-classic arcade game in Turtle graphics.</p>
+										<ul class="tags"><li>Python</li><li>Turtle</li></ul>
+										<div class="links"><a href="https://github.com/yogarajalakshmi-s/arcade-game" target="_blank" rel="noopener" class="icon brands fa-github">GitHub</a></div>
+									</div>
+								</article>
+								<article class="card" data-filter="games">
+									<div class="media"><img src="../images/breakout-game.jpg" alt="" loading="lazy" /></div>
+									<div class="body">
+										<h3>Breakout</h3>
+										<p class="meta">2023 · Turtle</p>
+										<p class="desc">The 80s brick-breaking hit, rebuilt in Python.</p>
+										<ul class="tags"><li>Python</li><li>Turtle</li></ul>
+										<div class="links"><a href="https://github.com/yogarajalakshmi-s/80s-hit-breakout-game" target="_blank" rel="noopener" class="icon brands fa-github">GitHub</a></div>
+									</div>
+								</article>
+								<article class="card" data-filter="games">
+									<div class="media"><img src="../images/snake-game.jpg" alt="" loading="lazy" /></div>
+									<div class="body">
+										<h3>Snake</h3>
+										<p class="meta">2023 · Turtle</p>
+										<p class="desc">The classic 90s snake game.</p>
+										<ul class="tags"><li>Python</li><li>Turtle</li></ul>
+										<div class="links"><a href="https://github.com/yogarajalakshmi-s/local_projects/tree/snake-game" target="_blank" rel="noopener" class="icon brands fa-github">GitHub</a></div>
+									</div>
+								</article>
+							</div>
+						</section>
+
+						<p style="text-align:center; margin-top:3rem;">
+							<a href="https://github.com/yogarajalakshmi-s?tab=repositories" target="_blank" rel="noopener" class="button icon brands fa-github">See all repositories on GitHub</a>
+						</p>
+						</section>
+					</div>
+
+				<!-- Footer -->
+				<footer id="footer">
+					<section style="text-align: center;">
+						<h3>Social</h3>
+						<ul class="icons alt">
+							<li><a href="https://www.linkedin.com/in/yoga-sathyanarayanan/" class="icon brands fa-linkedin" target="_blank"><span class="label">LinkedIn</span></a></li>
+							<li><a href="https://github.com/yogarajalakshmi-s" class="icon brands alt fa-github" target="_blank"><span class="label">GitHub</span></a></li>
+						</ul>
+					</section>
+				</footer>
 			</div>
-		</main>
 
-		<footer class="site-footer">
-			<div class="wrap">
-				<span>&copy; 2026 Yoga Sathyanarayanan</span>
-				<nav>
-					<a href="https://github.com/yogarajalakshmi-s" target="_blank" rel="noopener">GitHub</a>
-					<a href="https://www.linkedin.com/in/yoga-sathyanarayanan/" target="_blank" rel="noopener">LinkedIn</a>
-					<a href="mailto:ys6678@nyu.edu">Email</a>
-				</nav>
-			</div>
-		</footer>
-		<script>
-			(function () {
-				var buttons = document.querySelectorAll('.pills button');
-				var cards = document.querySelectorAll('.project');
-				var sections = document.querySelectorAll('.project-section');
-				function apply(f) {
-					cards.forEach(function (c) {
-						var tags = ' ' + c.getAttribute('data-filter') + ' ';
-						c.hidden = !(f === 'all' || tags.indexOf(' ' + f + ' ') !== -1);
-					});
-					sections.forEach(function (s) { s.hidden = !s.querySelector('.project:not([hidden])'); });
+		<!-- Scripts -->
+			<script src="../assets/js/jquery.min.js"></script>
+			<script src="../assets/js/jquery.scrollex.min.js"></script>
+			<script src="../assets/js/jquery.scrolly.min.js"></script>
+			<script src="../assets/js/browser.min.js"></script>
+			<script src="../assets/js/breakpoints.min.js"></script>
+			<script src="../assets/js/util.js"></script>
+			<script src="../assets/js/main.js"></script>
+			<script>
+				(function () {
+					var buttons = document.querySelectorAll('.filter-bar button');
+					var cards = document.querySelectorAll('.project-grid .card');
+					var sections = document.querySelectorAll('.project-section');
+					function apply(f) {
+						cards.forEach(function (c) {
+							var tags = ' ' + c.getAttribute('data-filter') + ' ';
+							c.hidden = !(f === 'all' || tags.indexOf(' ' + f + ' ') !== -1);
+						});
+						sections.forEach(function (s) {
+							s.hidden = !s.querySelector('.card:not([hidden])');
+						});
+						buttons.forEach(function (b) {
+							var on = b.getAttribute('data-filter') === f;
+							b.classList.toggle('active', on);
+							b.setAttribute('aria-pressed', on);
+						});
+					}
 					buttons.forEach(function (b) {
-						var on = b.getAttribute('data-filter') === f;
-						b.classList.toggle('active', on);
-						b.setAttribute('aria-pressed', on);
+						b.addEventListener('click', function () {
+							var f = b.getAttribute('data-filter');
+							apply(f);
+							history.replaceState(null, '', f === 'all' ? location.pathname : '#' + f);
+						});
 					});
-				}
-				buttons.forEach(function (b) {
-					b.addEventListener('click', function () {
-						var f = b.getAttribute('data-filter');
-						apply(f);
-						history.replaceState(null, '', f === 'all' ? location.pathname : '#' + f);
-					});
-				});
-				var start = location.hash.slice(1);
-				if (document.querySelector('.pills button[data-filter="' + start + '"]')) apply(start);
-			})();
-		</script>
+					var start = location.hash.slice(1);
+					if (document.querySelector('.filter-bar button[data-filter="' + start + '"]')) apply(start);
+				})();
+			</script>
 	</body>
 </html>

@@ -1,85 +1,103 @@
-<!DOCTYPE html>
-<html lang="en">
+<!DOCTYPE HTML>
+<html>
 	<head>
+		<title>Blogs</title>
 		<meta charset="utf-8" />
-		<meta name="viewport" content="width=device-width, initial-scale=1" />
-		<title>Blog · Yoga Sathyanarayanan</title>
-		<meta name="description" content="Yoga Sathyanarayanan: software engineer, NYU CS, and occasional illustrator." />
-		<link rel="icon" type="image/x-icon" href="../../images/favicon.ico" />
-		<link rel="stylesheet" href="../../assets/css/fontawesome-all.min.css" />
-		<link rel="stylesheet" href="../../assets/css/site.css" />
-	</head>
-	<body>
-		<header class="topbar">
-			<div class="wrap">
-				<a href="../../" class="brand">Yoga<span>.</span></a>
-				<nav class="nav" aria-label="Main">
-				<a href="../../">About</a>
-				<a href="../../experience/">Experience</a>
-				<a href="../../education/">Education</a>
-				<a href="../../projects/">Projects</a>
-				<a href="../../blogs/courses/" class="active" aria-current="page">Blog</a>
-				<a href="../../art/">Art</a>
-				</nav>
-				<div class="social">
-					<a href="https://github.com/yogarajalakshmi-s" target="_blank" rel="noopener" aria-label="GitHub"><i class="fab fa-github"></i></a>
-					<a href="https://www.linkedin.com/in/yoga-sathyanarayanan/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
-					<a href="mailto:ys6678@nyu.edu" aria-label="Email"><i class="fas fa-envelope"></i></a>
-				</div>
-			</div>
-		</header>
+		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+		<link rel="stylesheet" href="../../assets/css/main.css" />
+		<link rel="stylesheet" href="../blog-list.css" />
+		<link rel="icon" type="image/x-icon" href="../../images/favicon.ico">
+		<noscript><link rel="stylesheet" href="../../assets/css/noscript.css" /></noscript>
+		<style>
+			.tag-list, .blog-list {
+				font-family: "Roboto", sans-serif !important;
+			}
 
-		<main>
-			<div class="wrap">
-				<header class="page-head">
-					<span class="eyebrow">Blog</span>
-					<h1>A random medley of <em class="serif">reflections</em></h1>
-					<p class="lede">Notes on courses I've taken and books I can't stop thinking about.</p>
+			.blog-list ul {
+				font-size: 17px;
+			}
+		</style>
+	</head>
+	<body class="is-preload">
+
+		<!-- Wrapper -->
+			<div id="wrapper">
+
+				<!-- Header -->
+				<header id="header">
+					<h2>YOGA SATHYANARAYANAN</h2>
+					<p>A random medley of reflections</p>
 				</header>
 
-				<div class="pills">
-					<a href="../courses/">Sci &amp; Tech</a>
-					<a href="../books/" class="active">Books</a>
+				<!-- Nav -->
+					<nav id="nav">
+						<ul class="links">
+							<li><a href="../../">About</a></li>
+							<li><a href="../../education/">Education</a></li>
+							<li><a href="../../experience/">Experience</a></li>
+							<li><a href="../../projects/">Projects</a></li>
+							<li class="active"><a href="../courses/">Blogs</a></li>
+							<li><a href="../../art/">Art</a></li>
+						</ul>
+
+						<ul class="icons">
+                            <li><a href="https://www.linkedin.com/in/yoga-sathyanarayanan/" class="icon brands fa-linkedin" target="_blank"><span class="label">LinkedIn</span></a></li>
+							<li><a href="https://github.com/yogarajalakshmi-s" class="icon brands fa-github" target="_blank"><span class="label">GitHub</span></a></li>
+						</ul>
+					</nav>
+
+				<!-- Main -->
+				<div id="main">
+					<div class="tag-list">
+						<ul>
+						  <li><a href="../courses/">Sci & Tech</a></li>
+						  <li><a href="../books/" class="selected">Books</a></li>
+						</ul>
+					  </div>
+					<!-- <span class="date">April 22, 2017</span> -->
+					<div class="blog-list">
+						<ul>
+							<li><a href="../books/best-sci-fi-stories/">
+								<p>Sci-fi stories that got me hooked up with this genre...</p><span class="post-meta">5 min read		·   Dec 04, 2023</span>
+							</a></li>
+						</ul>
+					</div>
+					<div class="blog-list">
+						<ul>
+							<li><a href="../books/gilmore-girls-book-references/">
+								<p>Top 20 Gilmore Girls book references that everyone should read!</p><span class="post-meta">5 min read		·   Nov 20, 2023</span>
+							</a></li>
+						</ul>
+					</div>
+					<div class="blog-list">
+						<ul>
+							<li><a href="../books/martian-odyssey/">
+								<p>Analysis of "A Martian Odyssey" by one of the most underrated writers, Stanley G. Weinbaum</p><span class="post-meta">4 min read		·   Jan 21, 2024</span>
+							</a></li>
+						</ul>
+					</div>
 				</div>
 
-				<div class="post-list">
-					<a class="card post-row" href="martian-odyssey/">
-						<img class="thumb" src="../../images/stars-1.jpg" alt="" />
-						<div>
-							<h3>Analysis of “A Martian Odyssey” by one of the most underrated writers, Stanley G. Weinbaum</h3>
-							<div class="meta">4 min read · Jan 21, 2024</div>
-						</div>
-						<i class="fas fa-arrow-right arrow"></i>
-					</a>
-					<a class="card post-row" href="best-sci-fi-stories/">
-						<img class="thumb" src="../../images/hitchhikers_guide_to_the_galaxy.jpg" alt="" />
-						<div>
-							<h3>Sci-fi stories that got me hooked on the genre</h3>
-							<div class="meta">5 min read · Dec 04, 2023</div>
-						</div>
-						<i class="fas fa-arrow-right arrow"></i>
-					</a>
-					<a class="card post-row" href="gilmore-girls-book-references/">
-						<img class="thumb" src="../../images/gilmore-girls.jpg" alt="" />
-						<div>
-							<h3>Top 20 Gilmore Girls book references that everyone should read!</h3>
-							<div class="meta">5 min read · Nov 20, 2023</div>
-						</div>
-						<i class="fas fa-arrow-right arrow"></i>
-					</a>
-				</div>
+                <!-- Footer -->
+				<footer id="footer">
+					<section style="text-align: center;">
+                        <h3>Links</h3>
+						<ul class="icons alt">
+							<li><a href="https://www.linkedin.com/in/yoga-sathyanarayanan/" class="icon brands fa-linkedin" target="_blank"><span class="label">LinkedIn</span></a></li>
+							<li><a href="https://github.com/yogarajalakshmi-s" class="icon brands alt fa-github" target="_blank"><span class="label">GitHub</span></a></li>
+						</ul>
+					</section>
+				</footer>
 			</div>
-		</main>
 
-		<footer class="site-footer">
-			<div class="wrap">
-				<span>&copy; 2026 Yoga Sathyanarayanan</span>
-				<nav>
-					<a href="https://github.com/yogarajalakshmi-s" target="_blank" rel="noopener">GitHub</a>
-					<a href="https://www.linkedin.com/in/yoga-sathyanarayanan/" target="_blank" rel="noopener">LinkedIn</a>
-					<a href="mailto:ys6678@nyu.edu">Email</a>
-				</nav>
-			</div>
-		</footer>
+		<!-- Scripts -->
+		<script src="../../assets/js/jquery.min.js"></script>
+		<script src="../../assets/js/jquery.scrollex.min.js"></script>
+		<script src="../../assets/js/jquery.scrolly.min.js"></script>
+		<script src="../../assets/js/browser.min.js"></script>
+		<script src="../../assets/js/breakpoints.min.js"></script>
+		<script src="../../assets/js/util.js"></script>
+		<script src="../../assets/js/main.js"></script>
+
 	</body>
 </html>
