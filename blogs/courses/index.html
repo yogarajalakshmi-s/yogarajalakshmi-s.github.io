@@ -1,90 +1,69 @@
-<!DOCTYPE HTML>
-<html>
+<!DOCTYPE html>
+<html lang="en">
 	<head>
-		<title>Blogs</title>
 		<meta charset="utf-8" />
-		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
-		<link rel="stylesheet" href="../../assets/css/main.css" />
-		<link rel="stylesheet" href="../blog-list.css" />
-		<link rel="icon" type="image/x-icon" href="../../images/favicon.ico">
-		<noscript><link rel="stylesheet" href="../../assets/css/noscript.css" /></noscript>
-		<style>
-			.tag-list, .blog-list {
-				font-family: "Roboto", sans-serif !important;
-			}
-
-			.blog-list ul {
-				font-size: 17px;
-			}
-		</style>
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<title>Blog · Yoga Sathyanarayanan</title>
+		<meta name="description" content="Yoga Sathyanarayanan: software engineer, NYU CS, and occasional illustrator." />
+		<link rel="icon" type="image/x-icon" href="../../images/favicon.ico" />
+		<link rel="stylesheet" href="../../assets/css/fontawesome-all.min.css" />
+		<link rel="stylesheet" href="../../assets/css/site.css" />
 	</head>
-	<body class="is-preload">
+	<body>
+		<header class="topbar">
+			<div class="wrap">
+				<a href="../../" class="brand">Yoga<span>.</span></a>
+				<nav class="nav" aria-label="Main">
+				<a href="../../">About</a>
+				<a href="../../experience/">Experience</a>
+				<a href="../../education/">Education</a>
+				<a href="../../projects/">Projects</a>
+				<a href="../../blogs/courses/" class="active" aria-current="page">Blog</a>
+				<a href="../../art/">Art</a>
+				</nav>
+				<div class="social">
+					<a href="https://github.com/yogarajalakshmi-s" target="_blank" rel="noopener" aria-label="GitHub"><i class="fab fa-github"></i></a>
+					<a href="https://www.linkedin.com/in/yoga-sathyanarayanan/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+					<a href="mailto:ys6678@nyu.edu" aria-label="Email"><i class="fas fa-envelope"></i></a>
+				</div>
+			</div>
+		</header>
 
-		<!-- Wrapper -->
-			<div id="wrapper">
-
-				<!-- Header -->
-				<header id="header">
-					<h2>YOGA SATHYANARAYANAN</h2>
-					<p>A random medley of reflections</p>
+		<main>
+			<div class="wrap">
+				<header class="page-head">
+					<span class="eyebrow">Blog</span>
+					<h1>A random medley of <em class="serif">reflections</em></h1>
+					<p class="lede">Notes on courses I've taken and books I can't stop thinking about.</p>
 				</header>
 
-				<!-- Nav -->
-					<nav id="nav">
-						<ul class="links">
-							<li><a href="../../">About</a></li>
-							<li><a href="../../education/">Education</a></li>
-							<li><a href="../../experience/">Experience</a></li>
-							<li><a href="../../projects/">Projects</a></li>
-							<li class="active"><a href="../courses/">Blogs</a></li>
-							<li><a href="../../art/">Art</a></li>
-						</ul>
-
-						<ul class="icons">
-                            <li><a href="https://www.linkedin.com/in/yoga-sathyanarayanan/" class="icon brands fa-linkedin" target="_blank"><span class="label">LinkedIn</span></a></li>
-							<li><a href="https://github.com/yogarajalakshmi-s" class="icon brands fa-github" target="_blank"><span class="label">GitHub</span></a></li>
-						</ul>
-					</nav>
-
-				<!-- Main -->
-				<div id="main">
-					<div class="tag-list">
-						<ul>
-						  <li><a href="../courses/" class="selected">Sci & Tech</a></li>
-						  <li><a href="../books/">Books</a></li>
-						</ul>
-					  </div>
-
-					<!-- <span class="date">April 22, 2017</span> -->
-					<div class="blog-list">
-						<ul>
-							<li><a href="../courses/prompt-engineering-course/">
-								<p>ChatGPT Prompt Engineering for Developers - Course offered by deeplearning.ai and OpenAI</p><span class="post-meta">3 min read		·   May 25, 2023</span>
-							</a></li>
-						</ul>
-					</div>
+				<div class="pills">
+					<a href="../courses/" class="active">Sci &amp; Tech</a>
+					<a href="../books/">Books</a>
 				</div>
 
-                <!-- Footer -->
-				<footer id="footer">
-					<section style="text-align: center;">
-                        <h3>Links</h3>
-						<ul class="icons alt">
-							<li><a href="https://www.linkedin.com/in/yoga-sathyanarayanan/" class="icon brands fa-linkedin" target="_blank"><span class="label">LinkedIn</span></a></li>
-							<li><a href="https://github.com/yogarajalakshmi-s" class="icon brands alt fa-github" target="_blank"><span class="label">GitHub</span></a></li>
-						</ul>
-					</section>
-				</footer>
+				<div class="post-list">
+					<a class="card post-row" href="prompt-engineering-course/">
+						<img class="thumb" src="../../images/prompt-course.png" alt="" />
+						<div>
+							<h3>ChatGPT Prompt Engineering for Developers: course offered by deeplearning.ai and OpenAI</h3>
+							<div class="meta">3 min read · May 25, 2023</div>
+						</div>
+						<i class="fas fa-arrow-right arrow"></i>
+					</a>
+				</div>
 			</div>
+		</main>
 
-		<!-- Scripts -->
-		<script src="../../assets/js/jquery.min.js"></script>
-		<script src="../../assets/js/jquery.scrollex.min.js"></script>
-		<script src="../../assets/js/jquery.scrolly.min.js"></script>
-		<script src="../../assets/js/browser.min.js"></script>
-		<script src="../../assets/js/breakpoints.min.js"></script>
-		<script src="../../assets/js/util.js"></script>
-		<script src="../../assets/js/main.js"></script>
-
+		<footer class="site-footer">
+			<div class="wrap">
+				<span>&copy; 2026 Yoga Sathyanarayanan</span>
+				<nav>
+					<a href="https://github.com/yogarajalakshmi-s" target="_blank" rel="noopener">GitHub</a>
+					<a href="https://www.linkedin.com/in/yoga-sathyanarayanan/" target="_blank" rel="noopener">LinkedIn</a>
+					<a href="mailto:ys6678@nyu.edu">Email</a>
+				</nav>
+			</div>
+		</footer>
 	</body>
 </html>
